@@ -1,0 +1,37 @@
+# Saltus chartae
+
+Un juego de plataformas dibujado a lápiz y marcador. Shadow escapa del Vacío y sale a un bosque de papel que se está borrando.
+
+![Pantalla de título](titulo.jpg)
+
+## [Descargar para Windows](https://github.com/accarbonell1987/saltus-chartae-demos/releases/latest/download/Saltus-chartae-Windows.zip)
+
+Es una versión de prueba de 64 bits. No hay que instalar nada.
+
+## Cómo abrirlo
+
+1. Descarga el archivo .zip.
+2. Haz clic derecho en él y elige **Extraer todo**.
+3. Abre la carpeta y haz doble clic en **Saltus chartae**.
+4. Si Windows dice «Windows protegió su PC», elige **Más información** y después **Ejecutar de todas formas**. Aparece porque el juego no tiene firma digital.
+
+## Controles
+
+| Acción | Teclado | Mando |
+|---|---|---|
+| Caminar | Flechas | Palanca o cruceta |
+| Saltar | Espacio | A |
+| Trepar muros | Arriba y abajo | Palanca o cruceta |
+| Deslizarse | C | B |
+| Golpear | X | X |
+| Golpe cargado | Mantener X | Mantener X |
+| Cambiar de zarpa | V | Y |
+| Llamar a Zapi | A | LB |
+| Pausa | Esc | Start |
+| Silenciar | M | |
+
+La partida se guarda sola en cada bandera.
+
+## Créditos
+
+Hecho con [Godot Engine](https://godotengine.org/license/) (licencia MIT). Letra Architects Daughter, de Kimberly Geswein (SIL OFL 1.1). Música tocada con los instrumentos FluidR3 GM, de Frank Wen (licencia MIT). Los textos completos de las licencias están dentro del .zip.

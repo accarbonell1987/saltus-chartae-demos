@@ -27,10 +27,11 @@ Es una versión de prueba de 64 bits. No hay que instalar nada.
 | Golpe cargado | Mantener X | Mantener X |
 | Cambiar de zarpa | V | Y |
 | Llamar a Zapi | A | LB |
+| Entrar en una casa | Arriba | Palanca o cruceta |
 | Pausa | Esc | Start |
 | Silenciar | M | |
 
-La partida se guarda sola en cada bandera.
+La partida se guarda sola en cada bandera. Con **Capítulos**, en el título, se empieza en cualquier lugar sin tocar la partida.
 
 ## Créditos
 

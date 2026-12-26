@@ -4,7 +4,7 @@ Un juego de plataformas dibujado a lápiz y marcador. Shadow escapa del Vacío y
 
 ![Pantalla de título](titulo.jpg)
 
-## [Descargar para Windows](https://github.com/accarbonell1987/saltus-chartae-demos/releases/latest/download/Saltus-chartae-Windows.zip)
+## [Descargar para Windows](https://github.com/accarbonell1987/saltus-chartae-demos/raw/main/Saltus-chartae-Windows.zip)
 
 Es una versión de prueba de 64 bits. No hay que instalar nada.
 

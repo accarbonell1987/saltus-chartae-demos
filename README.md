@@ -6,10 +6,10 @@ Un juego de plataformas dibujado a lápiz y marcador. Shadow escapa del Vacío y
 
 ## Descargar
 
-- **[Descargar para Windows](https://github.com/accarbonell1987/saltus-chartae-demos/raw/main/Saltus-chartae-Windows.zip)** (64 bits)
-- **[Descargar para Mac](https://github.com/accarbonell1987/saltus-chartae-demos/raw/main/Saltus-chartae-Mac.zip)** (con Apple o Intel)
+- **[Descargar para Windows](https://github.com/accarbonell1987/saltus-chartae-demos/releases/latest/download/Saltus-chartae-Windows.zip)** (64 bits)
+- **[Descargar para Mac](https://github.com/accarbonell1987/saltus-chartae-demos/releases/latest/download/Saltus-chartae-Mac.zip)** (con Apple o Intel)
 
-Es una versión de prueba. No hay que instalar nada.
+Es la demo completa, de unos 320 MB. No hay que instalar nada.
 
 ## Cómo abrirlo en Windows
 
@@ -36,6 +36,7 @@ Es una versión de prueba. No hay que instalar nada.
 | Cambiar de zarpa | V | Y |
 | Llamar a Zapi | A | LB |
 | Entrar en una casa | Arriba | Palanca o cruceta |
+| Cambiar entre Shadow y Luna | Z | RB |
 | Pausa | Esc | Start |
 | Silenciar | M | |
 
@@ -43,4 +44,4 @@ La partida se guarda sola en cada bandera. Con **Capítulos**, en el título, se
 
 ## Créditos
 
-Hecho con [Godot Engine](https://godotengine.org/license/) (licencia MIT). Letra Architects Daughter, de Kimberly Geswein (SIL OFL 1.1). Música tocada con los instrumentos FluidR3 GM, de Frank Wen (licencia MIT). Los textos completos de las licencias están dentro del .zip.
+Hecho con [Godot Engine](https://godotengine.org/license/) (licencia MIT). Letra Architects Daughter, de Kimberly Geswein (SIL OFL 1.1). Líquidos con Physical Liquids 2D, de Amradel201 (licencia MIT). Música tocada con los instrumentos FluidR3 GM, de Frank Wen (licencia MIT). Los textos completos de las licencias están dentro del .zip.

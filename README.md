@@ -21,7 +21,7 @@ Es una versión de prueba. No hay que instalar nada.
 
 1. Haz doble clic en el .zip, si no se extrajo solo.
 2. Haz doble clic en **Saltus chartae**. La primera vez el Mac lo bloquea, porque el juego no tiene firma de Apple. Cierra el aviso sin moverlo a la papelera.
-3. Abre **Ajustes del Sistema > Privacidad y seguridad**, baja hasta **Seguridad** y pulsa **Abrir igualmente**. Solo hace falta una vez. Apple lo explica [en esta página](https://support.apple.com/es-lamr/guide/mac-help/mh40616/mac).
+3. Abre **Ajustes del Sistema > Privacidad y seguridad**, baja hasta **Seguridad** y pulsa **Abrir igualmente**. Solo hace falta una vez. Apple lo explica [en esta página](https://support.apple.com/102445).
 
 ## Controles
 

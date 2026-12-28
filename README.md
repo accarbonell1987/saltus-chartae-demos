@@ -10,7 +10,7 @@ Un juego de plataformas dibujado a lápiz y marcador. Shadow escapa del Vacío y
 - **[Descargar para Mac](https://github.com/accarbonell1987/saltus-chartae-demos/releases/latest/download/Saltus-chartae-Mac.zip)** (con Apple o Intel)
 - **[Descargar para Android](https://github.com/accarbonell1987/saltus-chartae-demos/releases/latest/download/Saltus-chartae-Android.apk)** (Android 7.0 o posterior, versión de prueba)
 
-Es la demo completa: unos 212 MB en Android, 325 MB en Windows y 350 MB en Mac. En Windows y Mac no hay que instalar nada.
+Es la demo completa: unos 216 MB en Android, 330 MB en Windows y 355 MB en Mac. En Windows y Mac no hay que instalar nada.
 
 ## Cómo abrirlo en Windows
 

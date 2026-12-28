@@ -8,8 +8,9 @@ Un juego de plataformas dibujado a lápiz y marcador. Shadow escapa del Vacío y
 
 - **[Descargar para Windows](https://github.com/accarbonell1987/saltus-chartae-demos/releases/latest/download/Saltus-chartae-Windows.zip)** (64 bits)
 - **[Descargar para Mac](https://github.com/accarbonell1987/saltus-chartae-demos/releases/latest/download/Saltus-chartae-Mac.zip)** (con Apple o Intel)
+- **[Descargar para Android](https://github.com/accarbonell1987/saltus-chartae-demos/releases/latest/download/Saltus-chartae-Android.apk)** (Android 7.0 o posterior, versión de prueba)
 
-Es la demo completa, de unos 320 MB. No hay que instalar nada.
+Es la demo completa: unos 210 MB en Android, 325 MB en Windows y 350 MB en Mac. En Windows y Mac no hay que instalar nada.
 
 ## Cómo abrirlo en Windows
 
@@ -22,6 +23,20 @@ Es la demo completa, de unos 320 MB. No hay que instalar nada.
 1. Haz doble clic en el .zip, si no se extrajo solo.
 2. Haz doble clic en **Saltus chartae**. La primera vez el Mac lo bloquea, porque el juego no tiene firma de Apple. Cierra el aviso sin moverlo a la papelera.
 3. Abre **Ajustes del Sistema > Privacidad y seguridad**, baja hasta **Seguridad** y pulsa **Abrir igualmente**. Solo hace falta una vez. Apple lo explica [en esta página](https://support.apple.com/102445).
+
+## Cómo instalarlo en Android
+
+Es la primera versión para Android y todavía se está probando en teléfonos.
+
+1. Descarga el archivo .apk y ábrelo desde las descargas.
+2. Si el teléfono lo pide, acepta **Permitir desde esta fuente**. Aparece porque el juego no viene de Google Play.
+3. Pulsa **Instalar**.
+
+Se juega con los botones que salen en la pantalla o con un mando.
+
+## Si va lento
+
+En **Opciones > Efectos visuales** puedes bajar la definición y quitar efectos.
 
 ## Controles
 

@@ -10,7 +10,7 @@ Un juego de plataformas dibujado a lápiz y marcador. Shadow escapa del Vacío y
 - **[Descargar para Mac](https://github.com/accarbonell1987/saltus-chartae-demos/releases/latest/download/Saltus-chartae-Mac.zip)** (con Apple o Intel)
 - **[Descargar para Android](https://github.com/accarbonell1987/saltus-chartae-demos/releases/latest/download/Saltus-chartae-Android.apk)** (Android 7.0 o posterior, versión de prueba)
 
-Es la demo completa: unos 216 MB en Android, 330 MB en Windows y 355 MB en Mac. En Windows y Mac no hay que instalar nada.
+Es la demo completa: unos 215 MB en Android, 326 MB en Windows y 350 MB en Mac. En Windows y Mac no hay que instalar nada.
 
 ## Cómo abrirlo en Windows
 
@@ -48,14 +48,14 @@ En **Opciones > Efectos visuales** puedes bajar la definición y quitar efectos.
 | Deslizarse | C | B |
 | Golpear | X | X |
 | Golpe cargado | Mantener X | Mantener X |
-| Cambiar de zarpa | V | Y |
+| Cambiar de poder (Pintar o Extraer) | V | Y |
 | Llamar a Zapi | A | LB |
-| Entrar en una casa | Arriba | Palanca o cruceta |
+| Entrar por puertas | Arriba | Palanca o cruceta |
 | Cambiar entre Shadow y Luna | Z | RB |
 | Pausa | Esc | Start |
 | Silenciar | M | |
 
-La partida se guarda sola en cada bandera. Con **Capítulos**, en el título, se empieza en cualquier lugar sin tocar la partida.
+La partida se guarda sola en cada bandera. Si vienes de una versión anterior, tu partida abre, pero conviene elegir **Nueva partida** para ver la historia nueva. Con **Capítulos**, en el título, se empieza en cualquier lugar sin tocar la partida.
 
 ## Créditos
 
